@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Myleigh's Snack Bar — Snacks from Around the World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <header class="navbar">
+ <div class="nav-inner">
+      <div class="logo">🛒 Myleigh's <span>Snack Bar</span></div>
+      <div class="search-wrap">
+        <input type="text" id="searchInput" placeholder="Search snacks… (e.g. Takis, Pocky)" />
+      </div>
+      <button class="cart-btn" id="cartBtn">
+        🧺 Cart <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Snacks from Around the World 🌍</h1>
+    <p>Real snacks. Real cravings. Delivered to your door.</p>
+  </section>
+
+  <nav class="filters" id="filters">
+    <button class="filter-chip active" data-cat="all">All</button>
+    <button class="filter-chip" data-cat="chips">🥔 Chips</button>
+ <button class="filter-chip" data-cat="chocolate">🍫 Chocolate</button>
+    <button class="filter-chip" data-cat="candy">🍬 Candy</button>
+ <button class="filter-chip" data-cat="cookies">🍪 Cookies</button>
+    <button class="filter-chip" data-cat="asian">🍜 Asian Faves</button>
+  </nav>
+
+  <main class="grid" id="productGrid"></main>
+
+  <p class="empty-state" id="emptyState" hidden>No snacks found — try another search! 😢</p>
+
+  <!-- Cart drawer -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h2>Your Snack Stash 🧺</h2>
+<button class="close-btn" id="closeCart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+ <p class="cart-empty">Your cart is empty. Go grab some snacks!</p>
+    </div>
+    <div class="cart-footer">
+    <div class="cart-total">Total: <strong id="cartTotal">$0.00</strong></div>
+      <button class="checkout-btn" id="checkoutBtn">Checkout →</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <footer class="footer">
+    <p>Myleigh's Snack Bar © 2025 — Eat responsibly (or don't, we won't judge) 😋</p>
+  </footer>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>
